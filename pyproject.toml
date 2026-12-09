@@ -41,7 +41,7 @@ dependencies = [
 [project.optional-dependencies]
 full = [
     "psycopg2-binary>=2.9",
-    "redis>=6.4,<7",
+    "redis>=6.4,<9",
     "celery[redis]>=5.6,<6",
 ]
 
